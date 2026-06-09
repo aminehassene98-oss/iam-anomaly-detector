@@ -1,0 +1,13 @@
+{
+  "features": [
+    "hour",
+    "day_of_week",
+    "is_privileged_action",
+    "mfa_used",
+    "success",
+    "is_internal_ip",
+    "is_known_region"
+  ],
+  "min_score": -0.7302671169627903,
+  "max_score": -0.45327602981332576
+}
